@@ -103,6 +103,8 @@ DE: https://shop.printequipment.de/store-api/product-export/SWPEDGHSYNDVZTNVEEDO
 EN: https://shop.printequipment.de/en/store-api/product-export/SWPEAXMWDLRPCWDKTMRHQLPVVA/resellerEN.csv
 FR: https://shop.printequipment.de/fr/store-api/product-export/SWPEAE94AWXSMKHERUT3CDBAZA/resellerFR.csv
 
+https://shop.printequipment.de/staging/store-api/product-export/SWPEWNDBOUNNVMPQTNE5DVMXQW/reseller-masterdata-DE.csv
+
 --------
 
 https://shop.printequipment.de/rechtliches/datenschutz/
@@ -137,9 +139,9 @@ GL6ZZ-YCKRD-B56RQ-SE9PJ-TGTRM
 https://shop.printequipment.de/pe/pe_zugaenge.html
 
 --------
-
-Benutzername: ftp-user-1
-Passwort: aH54foLmAC5hNYQKnWN9
+FTP Zugangsdaten MaxCluster
+Benutzername: web-user
+Passwort: 2695D6dkeVzQjzzx
 Host: 194.6.210.198
 Port: 21
 /var/www/share/
@@ -151,6 +153,20 @@ Passwort: ?!Pe2026#
 
 --------
 
+https://app.maxcluster.de/a/login
+pkamdem@printequipment.de
+?!KogainG1980
+
+phpMyAdmin
+https://pma.maxcluster.net/c-1978/
+root
+V42wmWiCaq1Usmk2
+
+--------
+
+Datenbank shopware:
+https://shop.printequipment.de/admin#/sw/property/detail/{Eigenschafts-ID}
 
 
-
+Miri.0706@outlook.de 
+sfayolle@printequipment.de
